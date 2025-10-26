@@ -1,0 +1,8 @@
+version: "3.8"
+services:
+  memcached:
+    image: memcached:latest
+    command: ["memcached", "-m", "256", "-p", "11211", "-u", "memcache", "-v"]
+    ports:
+      - "11211"
+    restart: unless-stopped
